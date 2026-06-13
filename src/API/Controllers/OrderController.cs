@@ -11,7 +11,7 @@ namespace API.Controllers
         [HttpPost("CreateOrder")]
         public IActionResult Create(Order order)
         {
-            return Ok($"Order generated with order demo project and orderId id: {order.OrderId}");
+            return Ok($"Order generated with order demo practice project and orderId id: {order.OrderId}");
         }
     }
 }
